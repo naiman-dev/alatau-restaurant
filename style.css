@@ -1,0 +1,88 @@
+@import "./base.css";
+body {
+  --bg: #171817;
+  --ink: #fff3df;
+  --a: #e7bf82;
+}
+header {
+  background: #151513;
+}
+.brand,
+small {
+  color: var(--a);
+  letter-spacing: 0.2em;
+}
+h1,
+h2,
+h3,
+.brand {
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 500;
+}
+h2 {
+  margin-top: 22px;
+}
+.hero {
+  height: 100svh;
+  min-height: 550px;
+  background:
+    linear-gradient(#080604a6, #100c0866, #090704c9),
+    url(/hero.webp) center/cover;
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 22px;
+  text-align: center;
+}
+body:has(.hero) header {
+  position: absolute;
+  width: 100%;
+  background: none;
+}
+.hero h1 {
+  font-size: clamp(95px, 16vw, 310px);
+  line-height: 0.77;
+  margin: 12px 0 22px;
+}
+.hero p {
+  letter-spacing: 0.1em;
+}
+.hero small:before {
+  content: "◇ ───  ";
+}
+.hero small:after {
+  content: "  ─── ◇";
+}
+.cta,
+.cta:hover {
+  color: #241807;
+}
+.dish {
+  width: 100%;
+  text-align: left;
+  padding: 0;
+}
+.dish img {
+  margin-bottom: 20px;
+}
+.dish h3 {
+  margin-bottom: 8px;
+  font-size: 32px;
+}
+.split img {
+  aspect-ratio: 1.2;
+}
+.grid button {
+  padding: 0;
+}
+dialog img {
+  width: 100%;
+  height: 45vh;
+}
+
+@media (max-width: 740px) {
+  .hero {
+    background-image:
+      linear-gradient(#090504ac, #110b0688, #090704c9), url(/phone.webp);
+  }
+}

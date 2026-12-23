@@ -1,0 +1,15 @@
+{
+  "name": "alatau-restaurant-lead",
+  "main": "worker.mjs",
+  "compatibility_date": "2025-06-01",
+  "ratelimits": [
+    {
+      "name": "LIMITER",
+      "namespace_id": "300",
+      "simple": {
+        "limit": 4,
+        "period": 60
+      }
+    }
+  ]
+}
